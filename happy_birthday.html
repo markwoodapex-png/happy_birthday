@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Asal</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins, sans-serif;
+}
+
+body{
+background: radial-gradient(circle at top,#0f172a,#020617);
+color:white;
+overflow-x:hidden;
+}
+
+/* FLOWERS */
+.flowers{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+pointer-events:none;
+z-index:0;
+overflow:hidden;
+}
+
+.flower{
+position:absolute;
+font-size:18px;
+opacity:0.6;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(-10vh) rotate(0deg);}
+100%{transform:translateY(110vh) rotate(360deg);}
+}
+
+/* HERO */
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+position:relative;
+z-index:2;
+}
+
+.hero-card{
+background:rgba(255,255,255,0.06);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,0.1);
+padding:30px;
+border-radius:25px;
+max-width:420px;
+transform-style:preserve-3d;
+box-shadow:0 20px 60px rgba(0,0,0,0.5);
+}
+
+.hero h1{
+font-size:2.5rem;
+color:#fbbf24;
+}
+
+.hero h2{
+font-size:1.2rem;
+margin-top:10px;
+font-weight:300;
+}
+
+.hero p{
+margin-top:15px;
+font-size:0.95rem;
+color:#cbd5e1;
+line-height:1.6;
+}
+
+/* SECTIONS */
+section{
+padding:60px 20px;
+position:relative;
+z-index:2;
+max-width:500px;
+margin:auto;
+}
+
+.title{
+text-align:center;
+font-size:1.5rem;
+color:#fbbf24;
+margin-bottom:20px;
+}
+
+/* CARD */
+.card{
+background:rgba(255,255,255,0.06);
+backdrop-filter:blur(12px);
+border-radius:20px;
+padding:20px;
+border:1px solid rgba(255,255,255,0.08);
+line-height:1.8;
+}
+
+/* SPECIAL CARD (your new text section) */
+.special-card{
+background:linear-gradient(135deg, rgba(251,191,36,0.1), rgba(255,255,255,0.05));
+border:1px solid rgba(251,191,36,0.25);
+box-shadow:0 20px 60px rgba(0,0,0,0.5);
+padding:22px;
+border-radius:22px;
+line-height:1.9;
+backdrop-filter:blur(16px);
+}
+
+/* TIMELINE */
+.timeline-item{
+margin-bottom:15px;
+padding:15px;
+border-left:3px solid #fbbf24;
+background:rgba(255,255,255,0.04);
+border-radius:10px;
+}
+
+/* GRID */
+.grid{
+display:grid;
+gap:15px;
+}
+
+.reason{
+padding:18px;
+border-radius:15px;
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+}
+
+/* BUTTON */
+button{
+width:100%;
+padding:15px;
+border:none;
+border-radius:30px;
+background:#fbbf24;
+color:black;
+font-weight:600;
+margin-top:20px;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:40px 20px;
+opacity:0.7;
+font-size:0.9rem;
+}
+
+/* FLOAT */
+.float{
+animation:float 6s ease-in-out infinite;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="flowers" id="flowers"></div>
+
+<!-- HERO -->
+<div class="hero">
+<div class="hero-card float">
+<h1>Happy Birthday 🎉</h1>
+<h2>Asal</h2>
+<p>
+Today is a special day because someone truly special came into this world.
+You are beautiful, strong, and unforgettable.
+</p>
+</div>
+</div>
+
+<!-- MESSAGE -->
+<section>
+<div class="title">A Message for You</div>
+<div class="card">
+<p>
+Dear Asal, today is not just your birthday. It is the day the world became brighter.
+</p>
+<br>
+<p>
+I wish you happiness that never ends, dreams that come true, and a heart always full of peace.
+</p>
+<br>
+<p>— Hamid</p>
+</div>
+</section>
+
+<!-- ⭐ NEW SPECIAL SECTION (YOUR TEXT) -->
+<section>
+<div class="title">From My Heart</div>
+
+<div class="special-card">
+
+<p>
+Happy Birthday Asalem.<br><br>
+
+Hope you enjoy this day and I'm really happy that I have you in my life.<br><br>
+
+19th June, the day my queen of dream was born.<br><br>
+
+I'm so happy from the bottom of my heart that finally I've found you and you let me enter your heart.<br><br>
+
+<strong style="color:#fbbf24; font-size:1.1rem;">
+HAPPY BIRTHDAY MY EVERYTHING ❤️
+</strong>
+
+</p>
+
+</div>
+</section>
+
+<!-- TIMELINE -->
+<section>
+<div class="title">Our Moments</div>
+
+<div class="timeline-item">The day we started talking</div>
+<div class="timeline-item">The moments I realized you are special</div>
+<div class="timeline-item">Every smile you gave me</div>
+<div class="timeline-item">Today — Your Birthday ❤️</div>
+
+</section>
+
+<!-- REASONS -->
+<section>
+<div class="title">Why You Are Special</div>
+
+<div class="grid">
+<div class="reason">🌸 Your kindness</div>
+<div class="reason">✨ Your beautiful smile</div>
+<div class="reason">💫 Your strong heart</div>
+<div class="reason">🌷 Your pure soul</div>
+</div>
+
+</section>
+
+<!-- WISHES -->
+<section>
+<div class="title">My Wishes for You</div>
+
+<div class="card">
+May your life always be peaceful<br>
+May your dreams come true<br>
+May you always smile like today<br>
+May happiness never leave you
+</div>
+
+<button onclick="surprise()">Tap for Surprise ❤️</button>
+</section>
+
+<footer>
+Made with ❤️ by Hamid<br>
+For Asal — 19 June
+</footer>
+
+<script>
+
+// FLOWERS
+const flowers = document.getElementById("flowers");
+const symbols = ["🌸","🌷","🌹","✨"];
+
+for(let i=0;i<40;i++){
+let f=document.createElement("div");
+f.className="flower";
+f.innerHTML=symbols[Math.floor(Math.random()*symbols.length)];
+f.style.left=Math.random()*100+"%";
+f.style.animationDuration=(5+Math.random()*10)+"s";
+f.style.fontSize=(10+Math.random()*20)+"px";
+flowers.appendChild(f);
+}
+
+// SURPRISE
+function surprise(){
+document.body.style.background="radial-gradient(circle,#1e1b4b,#020617)";
+alert("Happy Birthday Asal ❤️\nYou are truly special!");
+}
+
+</script>
+
+</body>
+</html>
